@@ -1,9 +1,9 @@
 cask "peek" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.9"
-  sha256 arm:   "1f53d0cde4af46cb37c82dd0377e0c59cb33ccd3b642d3e1b29637a5c05e96ad",
-         intel: "8d635196ab97e6b9d958d88dffdda0138c561ea9e323192c0fd1f7fbf67c19d8"
+  version "0.1.10"
+  sha256 arm:   "240ca3b115a589da0f40562d86b9ff77d7b5e19180db6bf7d3d90df97e9d491e",
+         intel: "1a827ec1575c64583acaa4aa7006f6aa7f57dd55cac7338b3d983408fe1040ee"
 
   url "https://github.com/athlan20/peek/releases/download/v#{version}/Peek-#{version}-#{arch}.dmg"
   name "Peek"
